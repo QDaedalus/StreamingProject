@@ -88,3 +88,7 @@ To add new Python packages to the Airflow environment:
 *   **Spark**: Spark services are currently commented out in `docker-compose.yml`. Uncomment them if Spark processing is required.
     * This project created with youtube video tutorial https://www.youtube.com/watch?v=GqAcTrqKcrY 
     * Since spark version problems this project ends on kafka publishing phase
+    * New airflow version needs redis for Celery architecture and redis needs to be in same network in docker
+    * Broker is the main kafka service. Producer and consumer integrates data from here
+    * Control center is the UI interface for our kafka
+    * We need JDK for this project. If you don't have in your PC you need to install and add its path to .zshrc file. (For UNIX) 
