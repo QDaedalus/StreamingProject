@@ -1,0 +1,903 @@
+{"timestamp":"2025-11-20T12:42:01.695822","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-11-20T12:42:01.696066","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/kafka_stream.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-20T12:42:02.140667Z","level":"info","event":"Streaming data from API to Kafka...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:02.140787Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:01.946421","level":"info","event":"<BrokerConnection node_id=bootstrap-0 host=broker:29092 <connecting> [IPv4 ('172.19.0.8', 29092)]>: connecting to broker:29092 [('172.19.0.8', 29092) IPv4]","logger":"kafka.conn"}
+{"timestamp":"2025-11-20T12:42:01.946647","level":"info","event":"Probing node bootstrap-0 broker version","logger":"kafka.conn"}
+{"timestamp":"2025-11-20T12:42:01.948065","level":"info","event":"<BrokerConnection node_id=bootstrap-0 host=broker:29092 <connecting> [IPv4 ('172.19.0.8', 29092)]>: Connection complete.","logger":"kafka.conn"}
+{"timestamp":"2025-11-20T12:42:02.055294","level":"info","event":"Broker version identified as 2.6.0","logger":"kafka.conn"}
+{"timestamp":"2025-11-20T12:42:02.055400","level":"info","event":"Set configuration api_version=(2, 6, 0) to skip auto check_version requests on startup","logger":"kafka.conn"}
+{"timestamp":"2025-11-20T12:42:02.056724","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:02.283394","level":"info","event":"<BrokerConnection node_id=1 host=broker:29092 <connecting> [IPv4 ('172.19.0.8', 29092)]>: connecting to broker:29092 [('172.19.0.8', 29092) IPv4]","logger":"kafka.conn"}
+{"timestamp":"2025-11-20T12:42:02.283594","level":"info","event":"<BrokerConnection node_id=1 host=broker:29092 <connecting> [IPv4 ('172.19.0.8', 29092)]>: Connection complete.","logger":"kafka.conn"}
+{"timestamp":"2025-11-20T12:42:02.283678","level":"info","event":"<BrokerConnection node_id=bootstrap-0 host=broker:29092 <connected> [IPv4 ('172.19.0.8', 29092)]>: Closing connection. ","logger":"kafka.conn"}
+{"timestamp":"2025-11-20T12:42:02.457648","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:02.458224Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:02.630205","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:02.630921Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:02.804258","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:02.806598Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:02.977825","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:02.980140Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:03.467316","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:03.468144Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:03.658924","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:03.660537Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:03.844077","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:03.845425Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:04.012606","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:04.012960Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:04.182426","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:04.183294Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:04.359153","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:04.360062Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:04.521510","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:04.522803Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:04.696908","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:04.698113Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:04.870776","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:04.872463Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:05.067285","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:05.067533Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:05.228276","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:05.229010Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:05.388670","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:05.390156Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:05.549164","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:05.549466Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:05.705838","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:05.705903","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:05.706198Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:05.864614","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:05.866022Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:06.026162","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:06.026225","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:06.027865Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:06.175868","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:06.175933","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:06.178012Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:06.342441","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:06.342926Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:06.500466","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:06.500530","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:06.501037Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:06.655376","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:06.655452","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:06.655949Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:06.811027","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:06.819095Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:06.970246","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:06.970313","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:06.970898Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:07.131677","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:07.131744","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:07.131946Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:07.298554","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:07.298808Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:07.455221","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:07.455292","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:07.456030Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:07.621538","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:07.621601","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:07.621846Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:07.787434","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:07.787962Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:07.949061","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:07.949270","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:07.950059Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:08.109678","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:08.109930","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:08.110832Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:08.269050","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:08.269455Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:08.427204","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:08.427307","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:08.427759Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:08.593632","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:08.593952","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:08.595105Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:08.760359","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:08.760867Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:08.923786","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:08.924023","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:08.924794Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:09.085228","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:09.085522","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:09.086317Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:09.279604","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:09.280341Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:09.444549","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:09.444619","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:09.445210Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:09.603613","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:09.603773","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:09.604328Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:09.770478","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:09.771170Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:09.935234","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:09.935366","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:09.935900Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:10.091897","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:10.092077","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:10.092778Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:10.262879","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:10.263821Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:10.430371","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:10.430468","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:10.430903Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:10.591142","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:10.591211","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:10.591441Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:10.752014","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:10.752294Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:10.917927","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:10.917998","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:10.918247Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:11.066500","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:11.066681","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:11.067459Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:11.227641","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:11.227777","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:11.228894Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:11.396601","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:11.397173Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:11.555275","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:11.555469","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:11.556277Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:11.717067","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:11.717274","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:11.718103Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:11.883106","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:11.899242Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:12.047573","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:12.047676","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:12.048126Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:12.208016","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:12.208284","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:12.209284Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:12.378198","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:12.379033Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:12.541362","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:12.541635","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:12.542768Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:12.703678","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:12.703755","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:12.704041Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:12.870918","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:12.871553Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:13.040174","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:13.040465","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:13.041541Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:13.209398","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:13.209491","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:13.209933Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:13.370266","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:13.370734Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:13.529755","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:13.530019","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:13.531059Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:13.698154","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:13.698426","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:13.699449Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:13.868967","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:13.869881Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:14.034525","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:14.034637","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:14.035140Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:14.199511","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:14.199752","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:14.200402Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:14.379770","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:14.380683Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:14.543428","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:14.543762","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:14.544613Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:14.704241","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:14.704621","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:14.705752Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:14.878341","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:14.879098Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:15.038874","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:15.039259","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:15.041114Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:15.204331","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:15.204466","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:15.204954Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:15.370408","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:15.371284Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:15.528250","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:15.528370","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:15.528812Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:15.695207","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:15.695294","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:15.695639Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:15.857575","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:15.857991Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:16.018819","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:16.019055","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:16.019981Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:16.184193","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:16.184464","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:16.185363Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:16.353915","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:16.354424Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:16.521589","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:16.521893","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:16.522762Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:16.688828","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:16.689095","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:16.690006Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:16.856979","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:16.857893Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:17.021081","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:17.021280","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:17.037205Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:17.180094","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:17.180312","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:17.181132Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:17.348214","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:17.348997Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:17.510958","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:17.511240","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:17.512247Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:17.672091","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:17.672289","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:17.673002Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:17.840242","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:17.840810Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:18.016411","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:18.016550","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:18.017109Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:18.177433","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:18.177567","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:18.178106Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:18.339358","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:18.339671Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:18.526113","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:18.526315","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:18.527069Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:18.693792","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:18.693865","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:18.694237Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:18.854514","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:18.854853Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:19.007676","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:19.008012","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:19.009887Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:19.181189","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:19.181393","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:19.182239Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:19.348115","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:19.348778Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:19.504384","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:19.504502","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:19.505869Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:19.672438","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:19.672660","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:19.673516Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:19.841101","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:19.841843Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:20.005602","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:20.005841","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:20.006664Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:20.177850","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:20.178220","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:20.179139Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:20.340454","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:20.341339Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:20.504801","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:20.504909","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:20.505336Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:20.662752","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:20.662847","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:20.663187Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:20.851053","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:20.851528Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:21.010419","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:21.010690","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:21.011940Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:21.189427","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:21.189805","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:21.190792Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:21.356476","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:21.357106Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:21.516521","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:21.516750","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:21.518397Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:21.674158","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:21.674345","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:21.675023Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:21.942719","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:21.943332Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:22.106010","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:22.106179","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:22.115096Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:22.272150","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:22.272953Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:22.439282","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:22.439406","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:22.439940Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:22.603907","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:22.604156","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:22.605141Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:22.772804","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:22.773679Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:22.942474","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:22.942754","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:22.945618Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:23.107929","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:23.108076","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:23.108722Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:23.275470","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:23.276458Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:23.447591","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:23.447681","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:23.448116Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:23.607679","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:23.607860","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:23.610446Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:23.778478","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:23.779065Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:23.939209","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:23.939290","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:23.940153Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:24.097084","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:24.097204","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:24.097720Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:24.265559","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:24.266757Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:24.426239","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:24.426336","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:24.426709Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:24.584912","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:24.585062","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:24.585616Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:24.747989","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:24.748775Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:24.916357","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:24.916611","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:24.917487Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:25.077931","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:25.078214","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:25.078911Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:25.253068","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:25.253898Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:25.420091","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:25.420312","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:25.421091Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:25.583913","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:25.584086","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:25.584744Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:25.749693","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:25.750452Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:25.911568","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:25.911653","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:25.912066Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:26.071847","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:26.072064","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:26.072927Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:26.234843","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:26.234913","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:26.235203Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:26.392887","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:26.393221Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:26.551406","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:26.551531","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:26.552570Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:26.713513","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:26.713641","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:26.714940Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:26.872453","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:26.873290Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:27.037642","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:27.037879","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:27.039337Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:27.199423","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:27.199786","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:27.218406Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:27.369979","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:27.370790Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:27.536940","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:27.537115","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:27.537721Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:27.699288","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:27.699528","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:27.701181Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:27.874792","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:27.875597Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:28.043200","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:28.043396","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:28.044318Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:28.211822","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:28.212012","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:28.212761Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:28.378318","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:28.378869Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:28.536904","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:28.537026","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:28.537521Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:28.693425","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:28.693647","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:28.694581Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:28.858277","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:28.859407Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:29.023516","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:29.023852","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:29.024791Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:29.201919","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:29.202282","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:29.203073Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:29.369398","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:29.369964Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:29.885105","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:29.885765Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:30.048735","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:30.048918","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:30.049528Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:30.222790","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:30.223145","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:30.224178Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:30.395075","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:30.395326Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:30.554478","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:30.554725","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:30.555550Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:30.719737","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:30.719826","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:30.720151Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:30.884016","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:30.884519Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:31.035318","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:31.035462","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:31.036004Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:31.198292","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:31.198425","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:31.198932Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:31.367390","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:31.368326Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:31.537271","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:31.537433","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:31.538034Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:31.931388","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:31.931865Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:32.095117","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:32.095306","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:32.096661Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:32.257129","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:32.259771Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:32.669485","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:32.669563","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:32.722596Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:33.161026","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:33.161339Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:33.316687","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:33.317090Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:33.734801","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:33.735053","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:33.736014Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:33.906953","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:33.907839Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:34.069948","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:34.070074","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:34.070580Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:34.228760","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:34.229031","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:34.229925Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:34.626963","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:34.627208Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:34.791119","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:34.791540Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:34.952370","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:34.952738","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:34.953610Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:35.113258","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:35.113395","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:35.113964Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:35.289403","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:35.290233Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:35.460164","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:35.460365","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:35.461301Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:35.625239","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:35.625378","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:35.625960Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:36.132829","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:36.133653Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:36.645277","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:36.646258Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:36.817824","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:36.819095Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:36.969828","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:36.969888","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:36.970129Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:37.124682","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:37.124741","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:37.125335Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:37.312760","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:37.318099Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:37.472416","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:37.472487","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:37.473064Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:37.628455","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:37.628559","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:37.629326Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:37.786828","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:37.790521Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:37.967667","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:37.967744","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:37.969756Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:38.157109","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:38.157174","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:38.157866Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:38.327632","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:38.328497Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:38.478243","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:38.478300","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:38.478532Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:38.643092","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:38.643166","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:38.643947Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:38.846059","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:38.846318Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:39.030827","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:39.030884","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:39.031144Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:39.196755","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:39.196922","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:39.197550Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:39.367259","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:39.368153Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:39.525937","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:39.526022","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:39.526372Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:39.689561","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:39.689780","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:39.690690Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:39.863126","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:39.864198Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:40.042278","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:40.042571","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:40.043584Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:40.199564","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:40.199845","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:40.200904Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:40.362894","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:40.363445Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:40.522030","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:40.522255","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:40.523117Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:40.697943","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:40.698009","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:40.698236Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:40.868041","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:40.868337Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:41.282715","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:41.283585Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:41.451406","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:41.451730","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:41.452641Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:41.636271","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:41.636500","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:41.637241Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:41.830205","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:41.831021Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:41.998157","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:41.998371","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:41.999194Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:42.161697","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:42.161838","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:42.162886Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:42.319232","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:42.336995Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:42.487271","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:42.487587","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:42.488600Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:42.662265","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:42.662511","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:42.663366Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:42.829368","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:42.829860Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:42.984020","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:42.984244","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:42.985091Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:43.152334","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:43.152582","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:43.153458Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:43.321293","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:43.321908Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:43.486084","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:43.486288","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:43.487646Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:43.669459","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:43.669635","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:43.670232Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:43.838007","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:43.838983Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:44.010958","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:44.011184","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:44.012032Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:44.188644","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:44.188841","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:44.189664Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:44.366067","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:44.366871Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:44.536269","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:44.536522","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:44.537579Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:44.702726","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:44.702869","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:44.703503Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:44.876746","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:44.877615Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:45.046280","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:45.046524","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:45.048781Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:45.210117","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:45.210324","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:45.211231Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:45.378267","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:45.378755Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:45.533645","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:45.533890","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:45.534744Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:45.696714","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:45.696879","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:45.697417Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:45.863373","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:45.863692Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:46.019619","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:46.019962","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:46.021031Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:46.185664","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:46.185903","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:46.186840Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:46.362676","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:46.363664Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:46.554480","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:46.554646","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:46.555976Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:46.711856","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:46.712060","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:46.712825Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:46.933202","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:46.934012Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:47.105231","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:47.105545","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:47.106512Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:47.278779","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:47.280075Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:47.456723","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:47.457421","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:47.477260Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:47.622250","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:47.622360","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:47.622833Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:47.792285","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:47.793309Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:47.953878","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:47.954099","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:47.954993Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:48.120656","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:48.120731","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:48.121054Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:48.273731","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:48.274051Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:48.431169","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:48.431307","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:48.431737Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:48.597142","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:48.597365","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:48.598302Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:48.759909","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:48.760510Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:48.914373","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:48.914627","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:48.915508Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:49.081118","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:49.081287","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:49.081988Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:49.260491","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:49.261260Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:49.427035","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:49.427304","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:49.428180Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:49.600332","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:49.600560","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:49.601373Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:49.775487","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:49.776518Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:49.939740","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:49.939956","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:49.940758Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:50.107177","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:50.107496","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:50.108446Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:50.278351","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:50.279250Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:50.448698","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:50.448983","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:50.449898Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:50.615861","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:50.616146","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:50.617152Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:50.775682","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:50.775976Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:50.937092","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:50.937179","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:50.937591Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:51.099336","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:51.099713","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:51.100848Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:51.277521","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:51.278406Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:51.439967","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:51.440198","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:51.441053Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:51.607203","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:51.607377","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:51.608376Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:51.766239","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:51.767135Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:51.931947","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:51.932168","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:51.933087Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:52.107657","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:52.107850","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:52.108731Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:52.276368","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:52.276812Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:52.436315","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:52.436599","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:52.437406Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:52.592946","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:52.593173","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:52.605484Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:52.764419","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:52.765210Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:52.929784","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:52.930025","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:52.931438Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:53.094629","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:53.094856","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:53.095922Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:53.260607","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:53.261420Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:53.436005","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:53.436285","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:53.438221Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:53.592618","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:53.592736","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:53.593201Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:53.748531","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:53.749150Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:53.914912","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:53.915131","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:53.916053Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:54.082077","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:54.083000","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:54.085115Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:54.255759","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:54.256038Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:54.412402","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:54.412507","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:54.412862Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:54.578077","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:54.578310","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:54.579289Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:54.750837","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:54.751382Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:54.913381","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:54.913480","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:54.913835Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:55.076543","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:55.076676","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:55.077209Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:55.245686","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:55.246543Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:55.406862","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:55.407074","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:55.407863Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:55.577277","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:55.577517","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:55.578345Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:55.746923","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:55.747532Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:55.908395","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:55.908485","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:55.908819Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:56.066558","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:56.066792","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:56.067699Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:56.237932","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:56.238212","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:56.239404Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:56.409458","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:56.410243Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:56.581947","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:56.582142","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:56.584198Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:56.750349","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:56.751415Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:56.920263","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:56.920512","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:56.921489Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:57.079519","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:57.079715","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:57.080518Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:57.249397","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:57.250978Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:57.414375","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:57.414652","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:57.415807Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:57.588834","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:57.589045","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:57.591310Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:57.757984","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:57.767836Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:57.924546","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:57.924819","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:57.925810Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:58.085565","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:58.085768","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:58.087214Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:58.249493","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:58.250422Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:58.415584","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:58.415707","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:58.416199Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:58.577721","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:58.577958","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:58.578854Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:58.755603","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:58.756768Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:58.923895","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:58.924117","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:58.925079Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:59.087637","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:59.087834","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:59.089302Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:59.258581","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:59.259412Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:59.430208","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:59.430410","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:59.431218Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:59.595671","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:59.595948","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:59.598128Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:59.758368","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:59.759412Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:42:59.930898","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:42:59.931092","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:42:59.931800Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:43:00.102311","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:43:00.102520","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:43:00.103252Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:43:00.267789","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:43:00.268619Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:43:00.705967","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:43:00.706101","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:43:00.706741Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:43:00.868238","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:43:00.868503Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:43:01.017988","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:43:01.018179","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:43:01.018947Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:43:01.182576","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:43:01.182775","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:43:01.183546Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:43:01.345272","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:43:01.345880Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:43:01.511091","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:43:01.511370","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:43:01.512554Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:43:01.693069","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:43:01.693207","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:43:01.693634Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:43:01.866686","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:43:01.867505Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:43:02.024560","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:43:02.025347","level":"info","event":"Getting data from API...","logger":"root"}
+{"timestamp":"2025-11-20T12:43:02.027497Z","level":"info","event":"Getting data from API...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-20T12:43:02.189515","level":"error","event":"Error sending data to Kafka: list index out of range","logger":"root"}
+{"timestamp":"2025-11-20T12:43:02.190435","level":"info","event":"<BrokerConnection node_id=1 host=broker:29092 <connected> [IPv4 ('172.19.0.8', 29092)]>: Closing connection. ","logger":"kafka.conn"}
+{"timestamp":"2025-11-20T12:43:02.191924","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}
